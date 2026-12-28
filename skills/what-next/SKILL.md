@@ -25,6 +25,8 @@ A ScaleFarm account can be created on the way. Until it is connected, nothing ab
 
 When the person asks what happened lately, `get_report` has the latest report in plain words.
 
+`start_analysis` has ScaleFarm look at the data again now. It uses raindrops, ScaleFarm's credits: say so, and do it when the person asks.
+
 ## Presenting a recommendation
 
 - Give the change, the finding behind it, and how certain it is. `get_recommendation` has the detail.
@@ -36,9 +38,16 @@ When the person asks what happened lately, `get_report` has the latest report in
 - `build_recommendation` has ScaleFarm write the change in the product's code or theme. Do it when the person asks for it, for the recommendation they chose.
 - It uses raindrops, ScaleFarm's credits. `get_recommendation` says about how many, and how many are left: tell the person before starting.
 - It takes a few minutes. `get_recommendation` tells when it is ready.
-- The person looks at the change and puts it live on its ScaleFarm page: give them that address.
-- Where Autonomous farm is on, the change goes live without a review. Tell the person first, and continue once they agree.
+- It writes to the person's own product: a new branch and a draft pull request on GitHub, or a hidden copy of the theme on Shopify.
+- `stop_build` cancels a build in progress, and drops what was being written.
 - ScaleFarm measures the changes it builds. A change written another way is not tied to its recommendation, so its effect is not measured. Say so if the person hesitates between the two: the choice is theirs.
+
+## Putting a change live
+
+- This publishes to the product people use: the pull request is merged, or the new theme becomes the store's live theme.
+- Most of the time, the person looks at the change and puts it live on its ScaleFarm page: give them that address.
+- Where Autonomous farm is on, a change goes live without a review, once it is built and its checks pass. Tell the person before the build, and continue once they agree.
+- `merge_change` puts a built change live from the conversation. It is only accepted where Autonomous farm is on. Use it when the person asks for that change to go live, never on your own initiative.
 
 ## Afterwards
 
