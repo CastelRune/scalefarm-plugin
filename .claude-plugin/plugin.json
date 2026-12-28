@@ -1,8 +1,8 @@
 {
   "name": "scalefarm",
   "displayName": "ScaleFarm",
-  "version": "1.0.0",
-  "description": "Find what to change in your website, app or Shopify store, have it built, and see what it did.",
+  "version": "1.0.1",
+  "description": "ScaleFarm looks after your product, from SaaS to e-commerce websites.",
   "author": {
     "name": "Tellter",
     "email": "hello@scalefarm.io",

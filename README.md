@@ -1,8 +1,8 @@
 # ScaleFarm
 
-Find what to change in your website, app or Shopify store, have it built, and see what it did.
+ScaleFarm looks after your product, from SaaS to e-commerce websites.
 
-ScaleFarm looks after a product. It reads how people use it, recommends changes with the evidence behind each one, builds the changes you choose, and measures what they did. This plugin brings it into your conversations with Claude.
+It reads how people use it, recommends changes with the evidence behind each one, builds the changes you choose, and measures what they did. This plugin brings it into your conversations with Claude.
 
 ## What is inside
 
