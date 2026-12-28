@@ -1,7 +1,7 @@
 {
   "name": "scalefarm",
   "displayName": "ScaleFarm",
-  "version": "1.0.1",
+  "version": "1.0.2",
   "description": "ScaleFarm looks after your product, from SaaS to e-commerce websites.",
   "author": {
     "name": "Tellter",
@@ -12,7 +12,7 @@
   "repository": "https://github.com/CastelRune/scalefarm-plugin",
   "license": "MIT",
   "keywords": ["analytics", "conversion", "growth", "ecommerce", "shopify", "website"],
-  "icon": "./assets/logo.png",
+  "icon": "./.claude-plugin/icon.png",
   "documentationUrl": "https://scalefarm.io/mcp-server",
   "supportUrl": "https://scalefarm.io/support",
   "privacyPolicyUrl": "https://scalefarm.io/privacy",
