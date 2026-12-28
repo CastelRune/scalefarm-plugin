@@ -1,0 +1,20 @@
+{
+  "name": "scalefarm",
+  "displayName": "ScaleFarm",
+  "version": "1.0.0",
+  "description": "Find what to change in your website, app or Shopify store, have it built, and see what it did.",
+  "author": {
+    "name": "Tellter",
+    "email": "hello@scalefarm.io",
+    "url": "https://scalefarm.io"
+  },
+  "homepage": "https://scalefarm.io/mcp-server",
+  "repository": "https://github.com/CastelRune/scalefarm-plugin",
+  "license": "MIT",
+  "keywords": ["analytics", "conversion", "growth", "ecommerce", "shopify", "website"],
+  "icon": "./assets/logo.png",
+  "documentationUrl": "https://scalefarm.io/mcp-server",
+  "supportUrl": "https://scalefarm.io/support",
+  "privacyPolicyUrl": "https://scalefarm.io/privacy",
+  "termsOfServiceUrl": "https://scalefarm.io/terms"
+}
